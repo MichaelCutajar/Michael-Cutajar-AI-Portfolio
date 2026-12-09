@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Michael Cutajar — Interactive Scientific Visualisation Gallery</title>
+<style>
+  :root {
+    --dark: #15171C; --stone: #F2F1EC; --chalk: #FAFAF8;
+    --ink: #14161A; --slate: #475569; --orange: #D94E1F; --teal: #0F766E;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: "Segoe UI", system-ui, -apple-system, sans-serif; background: var(--stone); color: var(--ink); line-height: 1.5; }
+  header { background: var(--dark); color: var(--chalk); padding: 42px 24px 34px; border-bottom: 4px solid var(--orange); }
+  .wrap { max-width: 1120px; margin: 0 auto; }
+  .kicker { font-family: ui-monospace, Consolas, monospace; font-size: 12px; letter-spacing: 0.1em; color: var(--orange); font-weight: 700; text-transform: uppercase; }
+  h1 { font-size: 30px; margin: 8px 0 10px; line-height: 1.12; letter-spacing: -0.02em; }
+  .stand { color: #D1D5DB; max-width: 780px; margin: 0 0 16px; font-size: 15px; }
+  .nav-links a { color: #38BDF8; margin-right: 18px; font-size: 13px; font-family: ui-monospace, Consolas, monospace; text-decoration: none; }
+  .nav-links a:hover { text-decoration: underline; }
+  main { padding: 32px 24px 56px; }
+  .legend { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 24px; }
+  .tag { display: inline-block; font-family: ui-monospace, Consolas, monospace; font-size: 11px; font-weight: 700; padding: 3px 8px; border-radius: 3px; letter-spacing: 0.04em; }
+  .t-emp  { background: #E6F4F1; color: #0B5D56; border: 1px solid var(--teal); }
+  .t-mix  { background: #FDF0EB; color: #B53B12; border: 1px solid var(--orange); }
+  .t-arch { background: #E2E8F0; color: #1E293B; border: 1px solid #64748B; }
+  .t-inv  { background: #FEF3C7; color: #92400E; border: 1px solid #D97706; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 18px; }
+  .card { background: var(--chalk); border: 1px solid #D4D2C9; border-top: 3px solid var(--dark); padding: 18px; display: flex; flex-direction: column; justify-content: space-between; }
+  .card.emp  { border-top-color: var(--teal); }
+  .card.mix  { border-top-color: var(--orange); }
+  .card h2 { font-size: 16px; margin: 10px 0 6px; color: var(--ink); }
+  .card p { font-size: 13.5px; color: var(--slate); margin: 0 0 14px; }
+  .btn { display: inline-block; background: var(--dark); color: #FFFFFF; padding: 7px 12px; font-family: ui-monospace, Consolas, monospace; font-size: 12px; text-decoration: none; border-radius: 2px; }
+  .btn:hover { background: var(--orange); }
+  footer { max-width: 1120px; margin: 0 auto; padding: 18px 24px 40px; border-top: 1px solid #C9C6BC; font-size: 12.5px; color: var(--slate); }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <div class="kicker">Michael Cutajar // Interactive Scientific Evidence Gallery</div>
+    <h1>Retrospective Data Visualisations &amp; Validation Figures</h1>
+    <p class="stand">
+      Self-contained Plotly interactive charts built from audited retrospective CSV aggregates and source code.
+      No external APIs, live financial feeds, or private wallet identifiers are embedded. Every chart explicitly
+      distinguishes empirical archived data, synthetic test fixtures, and architectural code maps.
+    </p>
+    <div class="nav-links">
+      <a href="https://github.com/diablo-made/Michael-Cutajar-AI-Portfolio">&larr; Central Portfolio Repository</a>
+      <a href="https://github.com/diablo-made/CrazyGames-Scrapper">CrazyGames Scout Public Code</a>
+    </div>
+  </div>
+</header>
+<main class="wrap">
+  <div class="legend">
+    <span class="tag t-emp">EMPIRICAL ARCHIVED DATA</span>
+    <span class="tag t-mix">EMPIRICAL VS SYNTHETIC FIXTURE</span>
+    <span class="tag t-arch">INSPECTED CODE / PROVENANCE</span>
+    <span class="tag t-inv">DESCRIPTIVE (INVALIDATED BENCHMARK)</span>
+  </div>
+
+  <div class="grid">
+    <article class="card emp">
+      <div>
+        <span class="tag t-emp">EMPIRICAL ARCHIVED DATA · 3D WEBGL</span>
+        <h2>V34 · Empirical BTC Two-Sided Quote Surface (3D)</h2>
+        <p>Rotatable 3D surface across 13,336 eligible 5-minute BTC quote observations (18–23 Jun 2026 UTC). 37/38 supported bins sit at −1.00¢ before fees; unsupported bins (n&lt;20) left blank.</p>
+      </div>
+      <div><a class="btn" href="charts/v34-btc-surface.html">Open Interactive 3D Surface &rarr;</a></div>
+    </article>
+
+    <article class="card emp">
+      <div>
+        <span class="tag t-emp">EMPIRICAL ARCHIVED DATA · 2D EXACT BIN</span>
+        <h2>V34b · Empirical BTC Quote Surface (Flat 2D Print Companion)</h2>
+        <p>Perceptually flat exact-bin companion preserving precise bin edges without perspective occlusion (37 bins at −1.00¢, 1 bin at −0.55¢, 10 sparse cells omitted).</p>
+      </div>
+      <div><a class="btn" href="charts/v34b-btc-surface-flat.html">Open 2D Exact-Bin View &rarr;</a></div>
+    </article>
+
+    <article class="card emp">
+      <div>
+        <span class="tag t-emp">EMPIRICAL ARCHIVED DATA · ANIMATED</span>
+        <h2>V35 · Deterministic Recorded Quote Window Playback</h2>
+        <p>Step-by-step animated playback of real recorded best-ask quotes from a single 19 June 00:00 UTC 5-minute window (9 observed snapshots, no line interpolation).</p>
+      </div>
+      <div><a class="btn" href="charts/v35-btc-playback.html">Open Animated Playback &rarr;</a></div>
+    </article>
+
+    <article class="card mix">
+      <div>
+        <span class="tag t-mix">EMPIRICAL VS SYNTHETIC FIXTURE</span>
+        <h2>V36 · TradingLab Delayed Paired Stress Comparison</h2>
+        <p>Separates real 19 Jun captured market books (1/91 5m, 0/33 15m → STRESS_FAIL) from a 23 Jun synthetic logic fixture (60/60 5m code-path check).</p>
+      </div>
+      <div><a class="btn" href="charts/v36-tradinglab-validation.html">Open Stress Comparison &rarr;</a></div>
+    </article>
+
+    <article class="card emp">
+      <div>
+        <span class="tag t-emp">EMPIRICAL ARCHIVED DATA</span>
+        <h2>V31 · Wallet Hunter Growth &amp; 9-Table Coverage</h2>
+        <p>994 matched UTC cycle logs across 38 days (genuine July logging gap preserved) paired with recounted July SQLite+WAL row counts (6,139,322 trades; 390,553 wallets).</p>
+      </div>
+      <div><a class="btn" href="charts/v31-wallet-coverage.html">Open Coverage Chart &rarr;</a></div>
+    </article>
+
+    <article class="card emp">
+      <div>
+        <span class="tag t-emp">EMPIRICAL ARCHIVED DATA</span>
+        <h2>V32 · 7-Variable Spearman Rank-Correlation Matrix</h2>
+        <p>Descriptive Spearman ρ matrix across the 132 deeply supported wallet score rows (≥5 CLV &amp; ≥5 open/closed shadows). No wallet addresses embedded.</p>
+      </div>
+      <div><a class="btn" href="charts/v32-wallet-correlation.html">Open Correlation Matrix &rarr;</a></div>
+    </article>
+
+    <article class="card emp">
+      <div>
+        <span class="tag t-emp">EMPIRICAL ARCHIVED DATA</span>
+        <h2>V33 · CLV Observation-Depth Distribution (n = 141,750)</h2>
+        <p>Log-scale frequency distribution exposing that 132,077 of 141,750 scored wallet rows (93.2%) recorded zero CLV observations.</p>
+      </div>
+      <div><a class="btn" href="charts/v33-wallet-distribution.html">Open Depth Distribution &rarr;</a></div>
+    </article>
+
+    <article class="card emp">
+      <div>
+        <span class="tag t-emp">EMPIRICAL ARCHIVED DATA</span>
+        <h2>V37 · Weather EMOS Per-City Sample Coverage</h2>
+        <p>Archived per-city resolved counts (2, 2, 2, 1, 0, 2) explaining why all six Gaussian EMOS calibration fits were honestly skipped rather than overfit.</p>
+      </div>
+      <div><a class="btn" href="charts/v37-forecast-coverage.html">Open Weather Coverage &rarr;</a></div>
+    </article>
+
+    <article class="card">
+      <div>
+        <span class="tag t-arch">INSPECTED PROVENANCE GRAPH</span>
+        <h2>V38 · Research Office Source-to-Decision Network</h2>
+        <p>Separates documented source-to-decision receipts (solid edges) from contextual academic reading (dashed edges) across VWAP, EMOS, and the 25-PDF audit.</p>
+      </div>
+      <div><a class="btn" href="charts/v38-research-provenance.html">Open Provenance Graph &rarr;</a></div>
+    </article>
+
+    <article class="card">
+      <div>
+        <span class="tag t-arch">INSPECTED CODE PATHS</span>
+        <h2>V39 · CrazyGames Scout Evidence &amp; Decision Workflow</h2>
+        <p>Implemented control flow across service.py, mcp_server.py, db.py (11 tables), 8-role council, and reasoning.py stress ranking.</p>
+      </div>
+      <div><a class="btn" href="charts/v39-scout-workflow.html">Open Scout Workflow &rarr;</a></div>
+    </article>
+
+    <article class="card">
+      <div>
+        <span class="tag t-inv">DESCRIPTIVE · INVALID_BENCHMARK</span>
+        <h2>V40 · CrazyGames Scout Ordinal RPS Recalculation</h2>
+        <p>Independently recomputed mean RPS (0.148040 vs 0.222222 across 15 cases) with committed INVALID_BENCHMARK audit verdict retained.</p>
+      </div>
+      <div><a class="btn" href="charts/v40-scout-benchmark.html">Open RPS Audit Chart &rarr;</a></div>
+    </article>
+  </div>
+</main>
+<footer>
+  Retrospective educational &amp; engineering evidence gallery · Michael Cutajar (Malta) · All raw private archives excluded.
+</footer>
+</body>
+</html>

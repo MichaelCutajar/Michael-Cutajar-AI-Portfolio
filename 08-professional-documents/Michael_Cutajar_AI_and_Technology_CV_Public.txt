@@ -1,0 +1,42 @@
+MICHAEL CUTAJAR
+Applied AI Workflows · Knowledge Systems · Technical Quality Assurance
+Location: Malta (EU) | Email: michaelcutajar@yahoo.com
+GitHub Portfolio: https://github.com/diablo-made/Michael-Cutajar-AI-Portfolio
+Public Code: https://github.com/diablo-made/CrazyGames-Scrapper
+Availability: Seeking paid part-time work or internship · Weekdays from 16:00 & weekends by arrangement
+
+PROFESSIONAL PROFILE
+--------------------------------------------------------------------
+Higher Secondary student and aspiring AI automation professional directing AI-assisted software, data, and research workflows. I define specifications, organise persistent knowledge systems, and verify results, with AI agents implementing code and technical systems under my direction, specifications, and review.
+
+CORE CAPABILITIES
+--------------------------------------------------------------------
+Multi-Agent Direction (Codex, Antigravity, Claude Code) · Model Context Protocol (5 MCP integrations) · Knowledge Vaults (SQLite, Obsidian) · Data Auditing & Technical QA · GitHub, Blender, Roblox Studio & Figma
+
+SELECTED INDEPENDENT PROJECTS
+--------------------------------------------------------------------
+Persistent AI Knowledge Infrastructure (Cross-Project System · 2026)
+  * Directed the structure of two SQLite and Obsidian vaults (177 structured records, 133 research sources, 39 documented AI skills), separating tested and pending skills.
+  * Preserved verified fixes alongside failed attempts so new AI sessions inherit proven constraints.
+
+CrazyGames Scout — Market Research & MCP Tool (Public GitHub Repository)
+  * Specified a Python CLI and MCP research workflow (64 passing tests) for structured market evaluation.
+  * Audited historical test results honestly, documenting benchmark flaws rather than overstating accuracy.
+
+Quantitative Research & Data Systems (Data Engineering & Audit · 2026)
+  * Directed an independent pipeline archiving 6.1 million trade records across 390,000+ wallets.
+  * Oversaw a 25-paper research audit separating verified findings from unsubstantiated claims.
+
+Invictum Studios — Multi-MCP 3D Workflow (Lasso a Dinosaur · In Development)
+  * Coordinated Blender, Roblox Studio, and Figma via MCP, directing visual revisions and build checks.
+  * Guided desktop optimisations reducing animation CPU cost by approximately 76.5% under a controlled desktop benchmark (mobile testing pending).
+
+EDUCATION & CERTIFICATIONS
+--------------------------------------------------------------------
+- Giovanni Curmi Higher Secondary School: Economics & English at A Level (in progress)
+- Francis Ebejer Secondary School, Dingli: MQF Level 3 & MATSEC SEC (7 Level 3 subjects incl. Maths, English & Maltese, 2026)
+- Certifications: Cisco Computer Hardware Basics (Nov 2026) · IBM AI Fundamentals (Nov 2026) · ICT C3 (MQF Level 3)
+
+LANGUAGES & ADDITIONAL EXPERIENCE
+--------------------------------------------------------------------
+Fluent Maltese & English · Competitive swimming background demonstrating discipline, teamwork, and long-term commitment.

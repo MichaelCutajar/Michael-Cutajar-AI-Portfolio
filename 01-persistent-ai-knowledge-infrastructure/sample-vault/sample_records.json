@@ -1,0 +1,81 @@
+[
+  {
+    "id": "v5-low-texel-palette-atlas-blur-failure",
+    "domain": "3d-environment",
+    "status": "FAILED",
+    "kind": "bug",
+    "last_verified": "2026-11-28",
+    "title": "V5 256px 16x16 Palette Atlas Texture Mip Blur Failure",
+    "summary": "Packing voxel foliage colours into a 256px 16x16 palette atlas yielded 16x16 px/face texels, triggering severe Roblox Studio mip-map blur and chroma washout.",
+    "root_cause": "Low per-face texel density combined with Studio texture mip-mapping.",
+    "guard_rule": "Never bake flat voxel colour palettes into low-resolution texture atlases for Roblox Studio.",
+    "related_ids": [
+      "roblox-decoupled-vertexcolor-tileable-stud-pipeline"
+    ]
+  },
+  {
+    "id": "roblox-decoupled-vertexcolor-tileable-stud-pipeline",
+    "domain": "3d-environment",
+    "status": "VERIFIED",
+    "kind": "technique",
+    "last_verified": "2026-11-28",
+    "title": "Decoupled Flat VertexColor + Single 512px Tileable Stud Map (V6.2)",
+    "summary": "Separate per-voxel colour into mesh VertexColor attributes and apply one shared 512x512 tileable stud normal/roughness map, achieving 1,024x area texel density with zero mip blur.",
+    "root_cause": "Solved V5 palette atlas blur across Hero, Gameplay, and Horizon LOD tiers.",
+    "guard_rule": "Pair with MeshPart.Color = Color3.new(1, 1, 1) to prevent Studio's 0.64x Medium Stone Grey GLB darkening.",
+    "related_ids": [
+      "v5-low-texel-palette-atlas-blur-failure",
+      "studio-glb-vertexcolor-darkening-fix"
+    ]
+  },
+  {
+    "id": "studio-glb-vertexcolor-darkening-fix",
+    "domain": "3d-pipeline",
+    "status": "VERIFIED",
+    "kind": "bugfix",
+    "last_verified": "2026-12-05",
+    "title": "Roblox Studio GLB Import 0.64x VertexColor Darkening Correction",
+    "summary": "Imported GLB MeshParts default to Medium Stone Grey (~0.64x multiply) unless MeshPart.Color is reset explicitly to pure white (1, 1, 1) during hydration.",
+    "root_cause": "Default Roblox MeshPart base tint multiplies imported glTF vertex colours.",
+    "guard_rule": "Enforce MeshPart.Color = Color3.new(1, 1, 1) inside Cloud asset hydration scripts.",
+    "related_ids": [
+      "roblox-decoupled-vertexcolor-tileable-stud-pipeline"
+    ]
+  },
+  {
+    "id": "kr-018-flat-2d-heatmap-for-static-print",
+    "domain": "scientific-visualisation",
+    "status": "APPROVED",
+    "kind": "principle",
+    "last_verified": "2026-12-08",
+    "title": "Prefer Perceptually Flat 2D Exact-Bin Heatmaps on Static A4 Print (KR-018)",
+    "summary": "Static 3D surface plots suffer perspective foreshortening and occlusion without stereo or interactive rotation (McGuffin et al. 2023; Besancon et al. 2021). Use flat 2D heatmaps in static PDFs and reserve rotatable 3D surfaces for interactive web galleries.",
+    "root_cause": "Applied directly to BTC empirical quote surface (37/38 supported bins at -1.00c) while retaining rotatable WebGL V34 in docs/charts/.",
+    "guard_rule": "Explicitly hatch or mark unsupported bins (n < 20) instead of interpolating gaps.",
+    "related_ids": []
+  },
+  {
+    "id": "research-office-vwap-diagnostic-isolation",
+    "domain": "quantitative-research",
+    "status": "VERIFIED",
+    "kind": "decision",
+    "last_verified": "2026-07-03",
+    "title": "Isolate Historical VWAP Strictly as a Diagnostic (Retain Executable Best Asks)",
+    "summary": "Multi-role review evaluated an external VWAP article against order-book microstructure principles: historical executed VWAP cannot proxy immediate executable liquidity. Retained live asks in net-gap checks and quarantined VWAP as a diagnostic.",
+    "root_cause": "Prevented optimistic paper fill bias from leaking into strategy evaluation.",
+    "guard_rule": "Always gate executable spread calculations on contemporaneous ask books plus modelled fees and slippage.",
+    "related_ids": []
+  },
+  {
+    "id": "phase11-held-out-creature-artistic-fail",
+    "domain": "3d-creatures",
+    "status": "FAILED",
+    "kind": "gate",
+    "last_verified": "2026-12-01",
+    "title": "Held-Out Creature Sculpting Exam Failed Artistic Review",
+    "summary": "An organic held-out creature prototype (Tidecrest Plesiosaur) failed artistic quality criteria and remained static/unrigged, blocking premature expansion to a full multi-species catalogue.",
+    "root_cause": "Organic creature anatomy and rigging standards were not yet mature enough for batch production.",
+    "guard_rule": "Hold batch creature catalogue generation until a single hero creature passes full visual and rigging review.",
+    "related_ids": []
+  }
+]
