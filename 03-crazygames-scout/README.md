@@ -1,6 +1,6 @@
 # 03 · CrazyGames Scout *(Published Software Case Study)*
 
-> **Original Public Repository (Source of Truth):** **[github.com/diablo-made/CrazyGames-Scrapper](https://github.com/diablo-made/CrazyGames-Scrapper)** *(v0.4 · commit `38a3a0d` · 6 Aug 2026)*  
+> **Original Public Repository (Source of Truth):** **[github.com/MichaelCutajar/CrazyGames-Scrapper](https://github.com/MichaelCutajar/CrazyGames-Scrapper)** *(v0.4 · commit `38a3a0d` · 6 Aug 2026)*  
 > Code is intentionally **not** duplicated here so original commit history, authorship, and test files remain intact in the primary repository.
 
 ## Project Objective & Human Direction

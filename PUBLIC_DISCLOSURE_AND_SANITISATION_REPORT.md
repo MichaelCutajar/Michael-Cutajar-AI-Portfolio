@@ -16,7 +16,7 @@
 | **Unreleased Roblox Source Code & Commercial Assets** | **0 found** | Zero `.rbxl`, `.lua`, `.blend`, or unreleased biome concept sheets (e.g., T24.1M Amber Canyon concepts) staged; only approved non-sensitive visual comparisons and telemetry included. |
 | **Large / Raw Private Databases** | **0 found** | Zero raw SQLite archives (`trades`, `wallets`, production vaults); replaced with a 6-record sanitised JSON sample (`sample_records.json`) and sanitised DDL overview. |
 | **Copyrighted Reference PDFs / Third-Party Videos** | **0 found** | Zero paywalled papers, books, or third-party clips redistributed; academic references cited bibliographically only. |
-| **Existing Public Repo Integrity (`CrazyGames-Scrapper`)** | **PRESERVED** | Linked directly to `https://github.com/diablo-made/CrazyGames-Scrapper` rather than duplicating source code. |
+| **Existing Public Repo Integrity (`CrazyGames-Scrapper`)** | **PRESERVED** | Linked directly to `https://github.com/MichaelCutajar/CrazyGames-Scrapper` rather than duplicating source code. |
 
 ## 2. Automated Verification Gate
 Every file in this repository passed automated post-build verification confirming:

@@ -8,7 +8,7 @@ A critical distinction in AI workflow engineering is separating **implemented ru
 
 ### Layer A — Actual Implemented Stack (Code & Log Verified)
 1. **Five Implemented MCP Servers:**
-   - `CrazyGames Scout mcp_server.py` — Public Python MCP server exposing structured evidence capture, search-plan confirmation, and validated council submission ([public repo](https://github.com/diablo-made/CrazyGames-Scrapper)).
+   - `CrazyGames Scout mcp_server.py` — Public Python MCP server exposing structured evidence capture, search-plan confirmation, and validated council submission ([public repo](https://github.com/MichaelCutajar/CrazyGames-Scrapper)).
    - `Roblox_Studio` MCP — Luau execution, Play Solo control, viewport/video capture, and Open Cloud invocation.
    - `blender` MCP (Blender 5.2 LTS) — Scripted geometry, material lab automation, and multi-angle viewport renders.
    - `roblox_visual_intelligence` MCP — Custom 10-tool local Python/OpenCV/FFmpeg server (nearest-neighbor micro-crops, Farneback optical flow, vault search, asset registry queries; 10/10 smoke checks passing, zero local AI models).
