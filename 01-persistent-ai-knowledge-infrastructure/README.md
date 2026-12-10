@@ -1,4 +1,4 @@
-# 01 · Persistent AI Knowledge Infrastructure *(Flagship Case Study)*
+# 01 · Persistent AI Knowledge Infrastructure *(Flagship Case Study & Build Guide)*
 
 ## Engineering Problem
 Stateless AI coding agents reset between sessions and repeatedly rediscover—or reintroduce—expensive failures unless verified constraints, rejected approaches, and domain standards live in an inspectable local system outside chat transcripts.
@@ -16,27 +16,44 @@ Across three independent domains, I directed a lightweight, **zero-local-AI** kn
 
 ---
 
-## Run the Working Sanitised SQLite FTS5 Demo Locally
+## Build-Your-Own Engineering Guide (5-Part Progressive Deep Dive)
 
-To demonstrate real retrieval without exposing private production vaults, [`sample-vault/`](sample-vault/) contains a self-contained, zero-dependency Python + SQLite FTS5 demo loaded with 6 sanitised canonical records:
+Want to build this exact local-first AI knowledge stack for your own workflows? Follow the step-by-step **[Build-Your-Own Guide](guide/README.md)** (zero external dependencies; clearly separates implemented core from educational demos and optional extensions):
 
-```bash
-# 1. Initialise the in-folder SQLite FTS5 index & run built-in verification tests
-python 01-persistent-ai-knowledge-infrastructure/sample-vault/demo_vault.py --self-test
-
-# 2. Query logged FAILED constraints (prevents repeating known mistakes)
-python 01-persistent-ai-knowledge-infrastructure/sample-vault/demo_vault.py search "palette atlas blur" --status FAILED
-
-# 3. Query VERIFIED / APPROVED reusable standards across domains
-python 01-persistent-ai-knowledge-infrastructure/sample-vault/demo_vault.py search "heatmap 2D print"
-
-# 4. Run the minimal specialist skill router (loads scoped skills + failure guards only)
-python 01-persistent-ai-knowledge-infrastructure/sample-vault/sample_skill_router.py "fix blurry Roblox voxel tree texture"
-```
+1. **[Architecture, Technology Selection & SQLite FTS5 / BM25](guide/01-architecture-and-sqlite-fts5.md)** *(incl. trade-off matrix vs vector databases & embeddings)*
+2. **[Canonical Knowledge Records, Failure Guards & Promotion Gates](guide/02-canonical-records-and-gates.md)**
+3. **[Building From Scratch, Obsidian Sync & Cross-Agent Recovery](guide/03-build-from-scratch-and-obsidian.md)**
+4. **[Specialist Skill Routing & MCP `stdio` Server Integration](guide/04-skill-routing-and-mcp-integration.md)**
+5. **[Testing, Troubleshooting, Security, Backups & Scaling](guide/05-testing-security-and-scaling.md)**
 
 ---
 
-## Deeper Technical Documentation (Progressive Disclosure)
+## Run the Working Sanitised Demo Locally (Python 3.10+ with SQLite FTS5)
+
+[`sample-vault/`](sample-vault/) provides a self-contained, zero-dependency educational demonstration (requiring a Python `3.10+` build with SQLite `FTS5` enabled) loaded with 6 sanitised canonical records, an Obsidian Markdown exporter, a specialist skill router, a minimal MCP `2024-11-05` `stdio` server demo, and an automated `unittest` suite:
+
+```bash
+# 1. Run the full isolated verification suite (FTS5, Obsidian export, Router, MCP stdio)
+python -m unittest discover -s 01-persistent-ai-knowledge-infrastructure/sample-vault -p "test_*.py" -v
+
+# 2. Query logged FAILED constraints (informs agent planning before code edits)
+python 01-persistent-ai-knowledge-infrastructure/sample-vault/demo_vault.py search "palette atlas blur" --status FAILED
+
+# 3. Inspect stats or export Obsidian-ready Markdown notes with [[wikilinks]]
+python 01-persistent-ai-knowledge-infrastructure/sample-vault/demo_vault.py stats
+python 01-persistent-ai-knowledge-infrastructure/sample-vault/demo_vault.py export-md --out ./obsidian_sample
+
+# 4. Run the specialist skill router (surfaces scoped skills + relevant failure guards)
+python 01-persistent-ai-knowledge-infrastructure/sample-vault/sample_skill_router.py "fix blurry Roblox voxel tree texture"
+```
+
+*(See [`sample-vault/mcp_config.example.json`](sample-vault/mcp_config.example.json) for sample client wiring—note that third-party desktop client integration is theoretical/untested for this minimal demo script; automated subprocess JSON-RPC tests run via [`.github/workflows/verify-knowledge-examples.yml`](../.github/workflows/verify-knowledge-examples.yml).)*
+
+---
+
+## Deeper Production Evidence
 - **[Complete Dated Source-to-Implementation Trace (28 Nov → 5 Dec 2026)](docs/failed-to-verified-trace.md)** — How a logged `FAILED` Material Lab texture diagnosis became a `VERIFIED` standard and was retrieved 7 days later to publish 128 permanent Cloud MeshIds.
 - **[Editorial & Visual Intelligence Vault Transfer](docs/editorial-vault-transfer.md)** — Applying the same SQLite FTS5 + promotion-gate methodology to an entirely new domain (`133` sources, `35` records, `7` contradictions, separate approval scopes).
 - **[Sanitised Obsidian Cross-Agent Handoff Template](sample-vault/sample_obsidian_handoff.md)** — Structured handoff format used between Codex and Claude Code.
+
+*Future Consideration (Not In Development): Packaging this knowledge-vault pattern into a standalone open-source framework is noted as a possible future project, deferred while prioritising active employment applications.*

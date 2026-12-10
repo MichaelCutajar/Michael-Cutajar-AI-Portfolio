@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "sanitised-knowledge-vault-demo": {
+      "command": "python",
+      "args": [
+        "<path-to-repo>/01-persistent-ai-knowledge-infrastructure/sample-vault/sample_mcp_server.py"
+      ],
+      "env": {
+        "PYTHONUTF8": "1"
+      }
+    }
+  }
+}

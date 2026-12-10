@@ -25,7 +25,7 @@ I direct AI-assisted technical projects by defining product specifications, stru
 
 ## Repository Navigation (Ordered by Employer Relevance)
 
-1. **[01 · Persistent AI Knowledge Infrastructure](01-persistent-ai-knowledge-infrastructure/README.md)** *(Flagship Case Study)* — Architecture, sanitised linked `FAILED → VERIFIED` trace, and a **working zero-dependency SQLite FTS5 retrieval demo** you can run locally in Python.
+1. **[01 · Persistent AI Knowledge Infrastructure](01-persistent-ai-knowledge-infrastructure/README.md)** *(Flagship Case Study & [5-Part Build-Your-Own Guide](01-persistent-ai-knowledge-infrastructure/guide/README.md))* — Architecture, sanitised linked `FAILED → VERIFIED` trace, and a **working zero-dependency SQLite FTS5 + MCP demo** with automated tests you can reproduce locally.
 2. **[02 · Multi-Agent Orchestration & MCP](02-multi-agent-orchestration-and-mcp/README.md)** — Explicit separation between actual implemented MCP infrastructure (`5` servers) and conceptual governance workflow, plus agent role division.
 3. **[03 · CrazyGames Scout](03-crazygames-scout/README.md)** — Architecture overview, 11-table schema summary, `64/64` test receipt, and benchmark invalidation audit linking directly to the [original public repository](https://github.com/diablo-made/CrazyGames-Scrapper).
 4. **[04 · Data Engineering (Wallet Hunter)](04-data-engineering/README.md)** — SQLite WAL schema, deterministic trade-key deduplication (`M13`), ingestion growth with unlogged gaps preserved, and cohort correlation diagnostics.

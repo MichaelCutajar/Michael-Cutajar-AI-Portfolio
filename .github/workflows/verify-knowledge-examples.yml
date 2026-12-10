@@ -1,0 +1,49 @@
+name: Verify Reproducible Knowledge Infrastructure Examples
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "01-persistent-ai-knowledge-infrastructure/**"
+      - ".github/workflows/verify-knowledge-examples.yml"
+  pull_request:
+    paths:
+      - "01-persistent-ai-knowledge-infrastructure/**"
+      - ".github/workflows/verify-knowledge-examples.yml"
+  workflow_dispatch:
+
+jobs:
+  verify-sample-vault:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python-version: ["3.11", "3.12"]
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python ${{ matrix.python-version }}
+        uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+
+      - name: Run isolated stdlib unittest suite (FTS5, Obsidian export, Router, MCP stdio)
+        env:
+          PYTHONNOUSERSITE: "1"
+          PYTHONUTF8: "1"
+        run: |
+          python -m unittest discover -s 01-persistent-ai-knowledge-infrastructure/sample-vault -p "test_*.py" -v
+
+      - name: Run CLI smoke checks in isolated temp workspace
+        env:
+          PYTHONNOUSERSITE: "1"
+          PYTHONUTF8: "1"
+        run: |
+          python 01-persistent-ai-knowledge-infrastructure/sample-vault/demo_vault.py --self-test
+          python 01-persistent-ai-knowledge-infrastructure/sample-vault/demo_vault.py init
+          python 01-persistent-ai-knowledge-infrastructure/sample-vault/demo_vault.py stats
+          python 01-persistent-ai-knowledge-infrastructure/sample-vault/demo_vault.py search "palette atlas blur" --status FAILED
+          python 01-persistent-ai-knowledge-infrastructure/sample-vault/sample_skill_router.py "fix blurry Roblox voxel tree texture"
+          python 01-persistent-ai-knowledge-infrastructure/sample-vault/demo_vault.py export-md --out /tmp/obsidian_ci_check
+          ls -la /tmp/obsidian_ci_check
